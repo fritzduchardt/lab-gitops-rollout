@@ -55,7 +55,7 @@ spec:
             - name: POLYGON_API_KEY
               value: <path:kv/data/fritzgpt/finclaw#polygonApiKey>
             - name: PORT
-              value: "9000"
+              value: "8000"
             - name: POST_INTERPRET_PATTERN
               value: finclaw_trump_scrape_iran
             - name: RAPIDAPI_KEY
@@ -82,7 +82,7 @@ spec:
           imagePullPolicy: Always
           name: finclaw
           ports:
-            - containerPort: 9000
+            - containerPort: 8000
           volumeMounts:
             - mountPath: /sync
               name: sync-dir

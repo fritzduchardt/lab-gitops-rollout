@@ -21,7 +21,7 @@ spec:
       containers:
         - env:
             - name: MCP_URL_FINCLAW
-              value: http://finclaw:9000
+              value: http://finclaw:8000
             - name: MCP_URL_ONESHOT
               value: http://oneshot-mcp:9000
             - name: ME
