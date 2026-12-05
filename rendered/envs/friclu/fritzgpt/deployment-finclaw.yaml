@@ -54,8 +54,6 @@ spec:
               value: app
             - name: POLYGON_API_KEY
               value: <path:kv/data/fritzgpt/finclaw#polygonApiKey>
-            - name: PORT
-              value: "8000"
             - name: POST_INTERPRET_PATTERN
               value: finclaw_trump_scrape_iran
             - name: RAPIDAPI_KEY
