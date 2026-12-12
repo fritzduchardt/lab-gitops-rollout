@@ -37,8 +37,6 @@ environment:
 #!      proto: mongodb
 #!    - proto: home-assistant
 #!    - proto: immich
-#!    - name: isabellabot
-#!      proto: oneshot
 #!    - name: karma
 #!      proto: karma
 #!    - proto: keycloak
