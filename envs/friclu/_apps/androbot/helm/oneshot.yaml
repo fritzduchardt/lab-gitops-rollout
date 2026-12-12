@@ -1,0 +1,17 @@
+ingress:
+  host: androbot.duchardt.net
+
+oneshotUi:
+  env:
+    API_URL: https://androbot.duchardt.net/backend
+
+oneshot:
+  env:
+    OS_MARKDOWN_VAULT_DIR_1: AndrikoSync/private
+    OS_PATTERN_TEMPLATE_DIR: /sync/AndrikoSync/patterns
+
+oneshotMcp:
+  enabled: false
+
+finclaw:
+  enabled: true

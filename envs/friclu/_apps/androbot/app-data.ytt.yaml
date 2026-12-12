@@ -2,7 +2,4 @@
 #@overlay/match-child-defaults missing_ok=True
 ---
 helm:
-  namespace: munchkinchat
-application:
-  namespace:
-    create: true
+  namespace: androbot

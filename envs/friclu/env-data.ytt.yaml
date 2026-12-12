@@ -31,6 +31,8 @@ environment:
     - proto: cloudnative-pg
     - name: fritzgpt
       proto: oneshot
+    - name: androbot
+      proto: oneshot
 #!    - name: fritzgptmongo
 #!      proto: mongodb
 #!    - proto: home-assistant
