@@ -33,6 +33,8 @@ environment:
       proto: oneshot
     - name: androbot
       proto: oneshot
+    - name: catnet
+      proto: oneshot
 #!    - name: fritzgptmongo
 #!      proto: mongodb
 #!    - proto: home-assistant
