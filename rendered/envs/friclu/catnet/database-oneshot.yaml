@@ -2,7 +2,7 @@ apiVersion: postgresql.cnpg.io/v1
 kind: Database
 metadata:
   name: oneshot
-  namespace: fritzgpt
+  namespace: catnet
 spec:
   cluster:
     name: oneshot

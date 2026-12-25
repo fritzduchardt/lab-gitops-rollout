@@ -1,0 +1,17 @@
+ingress:
+  host: catnet.duchardt.net
+
+oneshotUi:
+  env:
+    API_URL: https://catnet.duchardt.net/backend
+
+oneshot:
+  env:
+    OS_MARKDOWN_VAULT_DIR_1: ElkeSync/private
+    OS_PATTERN_TEMPLATE_DIR: /sync/ElkeSync/patterns
+
+oneshotMcp:
+  enabled: false
+
+finclaw:
+  enabled: true

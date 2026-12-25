@@ -14,11 +14,11 @@ metadata:
   labels:
     app.kubernetes.io/name: oneshot
   name: oneshot
-  namespace: fritzgpt
+  namespace: catnet
 spec:
   ingressClassName: nginx
   rules:
-    - host: fritzgpt.duchardt.net
+    - host: catnet.duchardt.net
       http:
         paths:
           - backend:
@@ -44,5 +44,5 @@ spec:
             pathType: ImplementationSpecific
   tls:
     - hosts:
-        - fritzgpt.duchardt.net
+        - catnet.duchardt.net
       secretName: oneshot-certificate

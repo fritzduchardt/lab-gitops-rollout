@@ -1,8 +1,8 @@
 apiVersion: v1
 kind: PersistentVolume
 metadata:
-  name: fritzgpt-sync-dir
-  namespace: fritzgpt
+  name: catnet-sync-dir
+  namespace: catnet
 spec:
   accessModes:
     - ReadWriteOnce
