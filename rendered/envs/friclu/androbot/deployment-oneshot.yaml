@@ -35,7 +35,7 @@ spec:
             - name: OS_MARKDOWN_VAULT_DIR_1
               value: AndrikoSync/private
             - name: OS_MARKDOWN_VAULT_DIR_2
-              value: BubaFritzShare/private
+              value: ""
             - name: OS_PATTERN_TEMPLATE_DIR
               value: /sync/AndrikoSync/patterns
             - name: OS_SYNC_PATTERN_DIR

@@ -8,6 +8,7 @@ oneshotUi:
 oneshot:
   env:
     OS_MARKDOWN_VAULT_DIR_1: ElkeSync/private
+    OS_MARKDOWN_VAULT_DIR_2: ""
     OS_PATTERN_TEMPLATE_DIR: /sync/ElkeSync/patterns
 
 oneshotMcp:
